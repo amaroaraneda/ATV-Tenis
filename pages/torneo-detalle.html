@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ATV Tenis - Detalle del Torneo</title>
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+    <link rel="stylesheet" href="/assets/css/tournaments.css" />
+  </head>
+  <body class="tournament-detail-page">
+    <main class="container tournament-detail-container">
+      <a class="btn btn-outline-primary tournament-back" href="/pages/torneos.html">
+        <i class="fas fa-arrow-left"></i> Volver a torneos
+      </a>
+
+      <section class="tournament-detail-hero">
+        <div class="tournament-detail-media">
+          <img id="tournamentDetailImage" alt="Imagen del torneo" />
+        </div>
+        <div class="tournament-detail-info">
+          <p class="tournament-detail-eyebrow">Detalles del torneo</p>
+          <h1 id="tournamentDetailTitle"></h1>
+          <div class="tournament-detail-meta">
+            <div><span>Fecha:</span> <strong id="tournamentDetailDate"></strong></div>
+            <div><span>Ubicación:</span> <strong id="tournamentDetailLocation"></strong></div>
+            <div><span>Categoría:</span> <strong id="tournamentDetailCategory"></strong></div>
+          </div>
+          <div id="tournamentDetailDescription" class="tournament-detail-description"></div>
+          <div id="tournamentDetailActions" class="tournament-detail-actions"></div>
+        </div>
+      </section>
+
+      <section class="tournament-detail-brackets">
+        <div class="tournament-detail-brackets-header">
+          <h2>Cuadros del torneo</h2>
+          <p>Selecciona la categoría para revisar el cuadro disponible.</p>
+        </div>
+        <div id="tournamentDetailTabs"></div>
+        <div id="tournamentDetailTabContent"></div>
+      </section>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+    <script src="/assets/js/script.js"></script>
+    <script src="/assets/js/tournaments.js"></script>
+    <script src="/assets/js/tournament-detail.js"></script>
+  </body>
+</html>

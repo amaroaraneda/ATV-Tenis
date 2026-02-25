@@ -1,0 +1,113 @@
+.admin-page {
+  padding: 2rem 0 4rem;
+}
+
+.admin-login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: radial-gradient(circle at top, #eef2ff 0%, #f8fafc 45%, #ffffff 100%);
+}
+
+#adminPanel {
+  display: none;
+}
+
+.admin-login-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 2.5rem;
+  width: min(520px, 100%);
+  box-shadow: 0 30px 60px rgba(15, 23, 42, 0.15);
+}
+
+.admin-login-brand {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.admin-login-brand img {
+  width: 80px;
+  height: auto;
+}
+
+.admin-login-form .btn {
+  font-weight: 600;
+}
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.admin-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.admin-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.admin-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.admin-item {
+  border: 1px solid #e8e8e8;
+  border-radius: 10px;
+  padding: 1rem;
+  background: #fafafa;
+}
+
+.admin-item h4 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.admin-item small {
+  display: block;
+  color: #666;
+  margin-bottom: 0.5rem;
+}
+
+.admin-actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.admin-form {
+  margin-top: 1.5rem;
+  border-top: 1px dashed #ddd;
+  padding-top: 1.5rem;
+  display: none;
+}
+
+.admin-form.is-visible {
+  display: block;
+}
+
+.admin-alert {
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+  color: #d9534f;
+}
+
+.admin-alert.is-success {
+  color: #28a745;
+}

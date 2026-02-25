@@ -1,0 +1,5 @@
+RewriteEngine On
+
+# Permite acceder a "torneos" sin .html
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^([^/.]+)$ $1.html [L]

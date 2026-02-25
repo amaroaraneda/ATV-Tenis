@@ -1,0 +1,10 @@
+{
+  "name": "atv-tenis",
+  "version": "1.0.0",
+  "description": "ATV Tenis Ranking System",
+  "main": "index.js",
+  "dependencies": {
+    "xlsx": "^0.18.5",
+    "papaparse": "^5.4.1"
+  }
+}

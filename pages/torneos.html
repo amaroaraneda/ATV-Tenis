@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AtvTenis - Torneos</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+    <img class="FULLSCR" src="/assets/images/tenis_torneos.jpg" alt="Torneos ATV">
+    <div class="container tournaments-page">
+        <div class="tournaments-header">
+            <h1 class="section-title">Torneos y Competencias</h1>
+            <p class="section-description">Descubre los próximos torneos y eventos de tenis en la región</p>
+            <div class="section-divider" aria-hidden="true"></div>
+        </div>
+
+        <!-- Filtros de Torneos -->
+        <div class="tournaments-filters mb-4">
+            <div class="filters-header">
+                <h3>Filtrar torneos</h3>
+                <p>Encuentra rápido el torneo que buscas por categoría, mes o texto.</p>
+            </div>
+            <div class="row">
+                <div class="col-md-4">
+                    <select class="form-control" id="categoryFilter">
+                        <option value="all">Todas las categorías</option>
+                        <option value="g2">Grado 2</option>
+                        <option value="g3">Grado 3</option>
+                        <option value="g4">Grado 4</option>
+                        <option value="regional">Regional</option>
+                    </select>
+                </div>
+                <div class="col-md-4">
+                    <select class="form-control" id="monthFilter">
+                        <option value="all">Todos los meses</option>
+                        <option value="1">Enero</option>
+                        <option value="2">Febrero</option>
+                        <option value="3">Marzo</option>
+                        <option value="4">Abril</option>
+                        <option value="5">Mayo</option>
+                        <option value="6">Junio</option>
+                        <option value="7">Julio</option>
+                        <option value="8">Agosto</option>
+                        <option value="9">Septiembre</option>
+                        <option value="10">Octubre</option>
+                        <option value="11">Noviembre</option>
+                        <option value="12">Diciembre</option>
+                    </select>
+                </div>
+                <div class="col-md-4">
+                    <div class="search-box">
+                        <input type="text" class="form-control" id="searchInput" placeholder="Buscar torneo...">
+                        <i class="fas fa-search"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Próximos Torneos -->
+        <div class="tournaments-section">
+            <h2 class="subsection-title">Próximos Torneos y Cuadros de Competencias</h2>
+            <div class="tournaments-meta">
+                <span id="tournamentsCount"></span>
+                <div class="tournaments-sort">
+                    <span class="tournaments-order">Orden</span>
+                    <button class="btn btn-sort" id="sortToggle" type="button">Más recientes</button>
+                </div>
+            </div>
+            <div class="row">
+            <!-- Torneos -->
+            </div>
+            <nav class="tournaments-pagination" aria-label="Paginación de torneos">
+                <ul class="pagination" id="tournamentsPagination"></ul>
+            </nav>
+        </div>
+
+
+    </div>
+<!-- Actualizar la sección de scripts al final del archivo -->
+<script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+ <script src="/assets/js/script.js"></script>
+ <script src="/assets/js/admin-session.js"></script>
+ <script src="/assets/js/tournaments.js"></script>
+ <script src="/assets/js/tournaments-admin-actions.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

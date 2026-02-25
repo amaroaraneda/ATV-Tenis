@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ATV Tenis - Administrador</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <link rel="stylesheet" href="/pages/assets/css/styles.css">
+  <link rel="stylesheet" href="/pages/assets/css/admin.css">
+</head>
+<body>
+  <div class="admin-login-page" id="loginPage">
+    <div class="admin-login-card">
+      <div class="admin-login-brand">
+        <img src="/assets/images/ATV.png" alt="ATV Tenis">
+        <div>
+          <h1>Acceso Administrador</h1>
+          <p>Ingresa tus credenciales para gestionar el contenido oficial.</p>
+        </div>
+      </div>
+      <form id="loginForm" class="admin-login-form">
+        <div class="form-group">
+          <label>Email</label>
+          <input class="form-control" type="email" id="loginEmail" placeholder="contacto@atvtenis.cl" required>
+        </div>
+        <div class="form-group">
+          <label>Contraseña</label>
+          <div class="input-group">
+            <input class="form-control" type="password" id="loginPassword" placeholder="••••••••" required>
+            <div class="input-group-append">
+              <button class="btn btn-outline-secondary" type="button" id="togglePassword">Mostrar</button>
+            </div>
+          </div>
+        </div>
+        <button class="btn btn-primary btn-block" type="submit">Entrar al panel</button>
+        <div class="admin-alert" id="loginAlert"></div>
+      </form>
+    </div>
+  </div>
+
+  <div class="container admin-page" id="adminPanel">
+    <header class="admin-header">
+      <div>
+        <h1>Panel de Administración</h1>
+        <p>Gestiona noticias, torneos y rankings desde un solo lugar.</p>
+      </div>
+      <button class="btn btn-outline-danger" id="logoutBtn">Cerrar sesión</button>
+    </header>
+
+    <section class="admin-card" id="newsSection">
+      <div class="admin-section-header">
+        <h2>Noticias</h2>
+        <button class="btn btn-outline-primary" id="newNewsBtn">Nueva noticia</button>
+      </div>
+      <div class="admin-grid" id="newsList"></div>
+      <div class="admin-form" id="newsFormWrapper">
+        <h3 id="newsFormTitle">Nueva noticia</h3>
+        <form id="newsForm">
+          <input type="hidden" id="newsId">
+          <div class="form-group">
+            <label>Título</label>
+            <input class="form-control" type="text" id="newsTitle" required>
+          </div>
+          <div class="form-group">
+            <label>Resumen</label>
+            <textarea class="form-control" id="newsSummary" rows="2"></textarea>
+          </div>
+          <div class="form-group">
+            <label>Contenido</label>
+            <textarea class="form-control" id="newsContent" rows="4"></textarea>
+          </div>
+          <div class="form-group">
+            <label>Imagen (URL)</label>
+            <input class="form-control" type="text" id="newsImage">
+          </div>
+          <div class="form-group">
+            <label>Fecha publicación</label>
+            <input class="form-control" type="date" id="newsPublished">
+          </div>
+          <button class="btn btn-primary" type="submit">Guardar</button>
+          <button class="btn btn-secondary" type="button" id="cancelNewsBtn">Cancelar</button>
+          <div class="admin-alert" id="newsAlert"></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="admin-card" id="tournamentsSection">
+      <div class="admin-section-header">
+        <h2>Torneos</h2>
+        <button class="btn btn-outline-primary" id="newTournamentBtn">Nuevo torneo</button>
+      </div>
+      <div class="admin-grid" id="tournamentList"></div>
+      <div class="admin-form" id="tournamentFormWrapper">
+        <h3 id="tournamentFormTitle">Nuevo torneo</h3>
+        <form id="tournamentForm">
+          <input type="hidden" id="tournamentId">
+          <div class="form-row">
+            <div class="form-group col-md-6">
+              <label>Nombre</label>
+              <input class="form-control" type="text" id="tournamentName" required>
+            </div>
+            <div class="form-group col-md-3">
+              <label>Fecha</label>
+              <input class="form-control" type="date" id="tournamentDate" required>
+            </div>
+            <div class="form-group col-md-3">
+              <label>Categoría</label>
+              <input class="form-control" type="text" id="tournamentCategory" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Ubicación</label>
+            <input class="form-control" type="text" id="tournamentLocation" required>
+          </div>
+          <div class="form-group">
+            <label>Imagen (URL)</label>
+            <input class="form-control" type="text" id="tournamentImage">
+          </div>
+          <div class="form-group">
+            <label>Descripción</label>
+            <textarea class="form-control" id="tournamentDescription" rows="3"></textarea>
+          </div>
+          <div class="form-row">
+            <div class="form-group col-md-6">
+              <label>Estado</label>
+              <input class="form-control" type="text" id="tournamentStatus" placeholder="upcoming">
+            </div>
+            <div class="form-group col-md-6">
+              <label>URL externa</label>
+              <input class="form-control" type="text" id="tournamentExternal">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Cuadros (JSON)</label>
+            <textarea class="form-control" id="tournamentBrackets" rows="4" placeholder='[{"category":"Sub 12","gender":"Varones","bracketImage":"/assets/images/..."}]'></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Guardar</button>
+          <button class="btn btn-secondary" type="button" id="cancelTournamentBtn">Cancelar</button>
+          <div class="admin-alert" id="tournamentAlert"></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="admin-card" id="rankingsSection">
+      <div class="admin-section-header">
+        <h2>Ranking Menores</h2>
+        <button class="btn btn-outline-primary" id="loadRankingBtn">Cargar</button>
+      </div>
+      <div class="form-row">
+        <div class="form-group col-md-4">
+          <label>Género</label>
+          <select class="form-control" id="rankingGender">
+            <option value="male">Varones</option>
+            <option value="female">Damas</option>
+          </select>
+        </div>
+        <div class="form-group col-md-4">
+          <label>Categoría</label>
+          <select class="form-control" id="rankingCategory">
+            <option value="sub10">Sub 10</option>
+            <option value="sub12">Sub 12</option>
+            <option value="sub14">Sub 14</option>
+            <option value="sub16">Sub 16</option>
+            <option value="sub18">Sub 18</option>
+          </select>
+        </div>
+      </div>
+      <textarea class="form-control" id="rankingEditor" rows="8" placeholder='[{"position":1,"name":"Nombre","points":10}]'></textarea>
+      <button class="btn btn-primary mt-3" id="saveRankingBtn">Guardar ranking</button>
+      <div class="admin-alert" id="rankingAlert"></div>
+    </section>
+  </div>
+
+  <script src="/assets/js/admin.js"></script>
+  <script src="/assets/js/admin-ui.js"></script>
+</body>
+</html>

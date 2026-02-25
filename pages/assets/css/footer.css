@@ -1,0 +1,53 @@
+
+.footer {
+    background-color: #f8f9fa;
+    /* Color de fondo del footer */
+    color: #343a40;
+    /* Color del texto del footer */
+    padding-bottom: 50px;
+
+}
+
+.footer h3 {
+    color: #343a40;
+    /* Color del título del footer */
+}
+
+.footer p,
+.footer ul {
+    font-size: 14px;
+    /* Tamaño de fuente para párrafos y listas del footer */
+}
+
+.footer ul {
+    list-style: none;
+    /* Eliminar viñetas de las listas del footer */
+    padding: 0;
+    /* Eliminar espaciado interno de las listas del footer */
+}
+
+.footer ul li {
+    margin-bottom: 10px;
+    /* Espaciado entre elementos de lista del footer */
+}
+
+.footer ul li a {
+    color: #343a40;
+    /* Color del enlace del footer */
+    text-decoration: none;
+    /* Eliminar subrayado del enlace del footer */
+}
+
+.footer ul li a:hover {
+    text-decoration: underline;
+    /* Añadir subrayado al pasar el cursor sobre el enlace del footer */
+}
+
+.container-footer {
+    background-color: transparent;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+

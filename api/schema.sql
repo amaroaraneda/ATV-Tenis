@@ -1,0 +1,66 @@
+-- ATV Tenis - Esquema MySQL
+
+CREATE TABLE IF NOT EXISTS users (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  email VARCHAR(190) NOT NULL UNIQUE,
+  password_hash VARCHAR(255) NOT NULL,
+  role ENUM('admin','editor') NOT NULL DEFAULT 'editor',
+  api_token VARCHAR(255) NULL,
+  token_expires_at DATETIME NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS news (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  title VARCHAR(255) NOT NULL,
+  summary TEXT NULL,
+  content TEXT NULL,
+  image_url VARCHAR(255) NULL,
+  published_at DATE NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS tournaments (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(255) NOT NULL,
+  date DATE NOT NULL,
+  category VARCHAR(50) NOT NULL,
+  location VARCHAR(255) NOT NULL,
+  image VARCHAR(255) NULL,
+  description TEXT NULL,
+  status VARCHAR(50) NULL,
+  external_url VARCHAR(255) NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS tournament_brackets (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  tournament_id INT NOT NULL,
+  category VARCHAR(50) NOT NULL,
+  gender VARCHAR(50) NOT NULL,
+  bracket_image VARCHAR(255) NULL,
+  FOREIGN KEY (tournament_id) REFERENCES tournaments(id) ON DELETE CASCADE
+);
+
+CREATE TABLE IF NOT EXISTS rankings (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  gender VARCHAR(10) NOT NULL,
+  category VARCHAR(20) NOT NULL,
+  position INT NOT NULL,
+  name VARCHAR(255) NOT NULL,
+  points INT NOT NULL DEFAULT 0
+);
+
+-- Usuario administrador inicial
+INSERT INTO users (email, password_hash, role)
+VALUES (
+  'contacto@atvtenis.cl',
+  '$2y$10$O2e47Do9Pp.2RDo2sM1uEO6s0fYpQ9a/9jv7Su8e6kGz6aAXM3/5K',
+  'admin'
+);
+
+-- Hash corresponde a la contraseña: Admin2026!
+

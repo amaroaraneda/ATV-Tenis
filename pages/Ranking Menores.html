@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ATV Tenis - Ranking</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+    <img class="FULLSCR" src="/assets/images/ranking_1.jpg">
+    <div class="container">
+        <div class="ranking-page">
+            <div class="ranking-header">
+                <span class="ranking-kicker">ATV Tenis</span>
+                <h1>Ranking Menores</h1>
+                <p class="ranking-lead">Clasificación oficial por categoría y división. Filtra para ver la tabla correspondiente y los puntos acumulados.</p>
+                <div class="ranking-meta">
+                    <div class="meta-item"><i class="fas fa-calendar-alt"></i> Actualización automática posterior a cada torneo</div>
+                    <div class="meta-item"><i class="fas fa-award"></i> Sistema de puntos oficial ATV</div>
+                </div>
+            </div>
+
+            <div class="ranking-filters card shadow-sm mb-4">
+                <div class="card-body">
+                    <div class="filter-title">
+                        <i class="fas fa-filter"></i>
+                        <span>Filtros de búsqueda</span>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                <label for="genderFilter">Categoría:</label>
+                                <select class="form-control" id="genderFilter">
+                                    <option value="male">Varones</option>
+                                    <option value="female">Damas</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                <label for="categoryFilter">División:</label>
+                                <select class="form-control" id="categoryFilter">
+                                    <option value="sub10">Sub 10</option>
+                                    <option value="sub12">Sub 12</option>
+                                    <option value="sub14">Sub 14</option>
+                                    <option value="sub16">Sub 16</option>
+                                    <option value="sub18">Sub 18</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="ranking-table">
+                <div class="table-responsive">
+                    <table class="table table-striped table-hover align-middle">
+                        <thead>
+                            <tr>
+                                <th class="rank-col sortable" data-sort="position" scope="col" aria-sort="ascending">Posición</th>
+                                <th class="sortable" data-sort="name" scope="col" aria-sort="none">Nombre</th>
+                                <th class="points-col" scope="col">Puntos</th>
+                            </tr>
+                        </thead>
+                        <tbody id="rankingTableBody">
+                        </tbody>
+                    </table>
+                </div>
+                <div class="ranking-footnote">
+                    <i class="fas fa-info-circle"></i>
+                    Los puntajes se actualizan de forma acumulativa según el reglamento vigente.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+    <script src="/assets/js/script.js"></script>
+    <script src="/assets/js/admin-session.js"></script>
+    <script src="/assets/js/ranking.js"></script>
+    <script src="/assets/js/ranking-admin-actions.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

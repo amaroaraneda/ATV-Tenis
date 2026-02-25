@@ -1,0 +1,826 @@
+[
+  {
+    "id": 1,
+    "name": "1er Torneo de Tenis Regional de Menores",
+    "date": "2025-01-14",
+    "category": "g4",
+    "location": "Club de Tenis San Felipe - La Troya",
+    "image": "/assets/images/Torneo_2do.png",
+    "description": "Primer torneo del año, en el club Club de Tenis San Felipe - La Troya (La Troya 1400 San Felipe) ",
+    "status": "upcoming",
+    "brackets": [
+      {
+        "category": "Sub 12",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/Cuadros/Cuadro SFV Sub 12 V.png"
+      },
+      {
+        "category": "Sub 14",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/Cuadros/Cuadro SFV Sub 14 V.png"
+      },
+      {
+        "category": "Sub 16",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/Cuadros/Cuadro SFV Sub 16 V.png"
+      },
+      {
+        "category": "Sub 18",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/Cuadros/Cuadro SFV Sub 18 V.png"
+      },
+      {
+        "category": "Sub 12",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/Cuadros/Cuadro SFV Sub 12 D.png"
+      },
+      {
+        "category": "Sub 14",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/Cuadros/Cuadro SFV Sub 14 D.png"
+      },
+      {
+        "category": "Sub 16",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/Cuadros/Cuadro SFV Sub 16 D.png"
+      },
+      {
+        "category": "Sub 18",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/Cuadros/FINAL SUB 18.png"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "1er Torneo de Tenis Regional de Menores",
+    "date": "2025-01-21",
+    "category": "g4",
+    "location": "Club los Molinos de Don Quijote / Bernardo Leighton 425, Peñablanca",
+    "image": "/assets/images/Torneo_Enero_26.jpg",
+    "description": "Sistemas Deportivos SPA <br> Banco Estado <br> Cuenta N090270721817 <br> Rut 77.501.999-9 <br> Cuenta vista <br> o <br> Chequera Electrónica <br> Correo: circuitolitoral2.O@gmail.com",
+    "status": "upcoming",
+    "brackets": [
+      {
+        "category": "Sub 10",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_2/c_tor_10_v.png"
+      },
+      {
+        "category": "Sub 12",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_2/c_tor_12_v.png"
+      },
+      {
+        "category": "Sub 14",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_2/c_tor_14_v.png"
+      },
+      {
+        "category": "Sub 16",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_2/c_tor_16_v.png"
+      },
+      {
+        "category": "Sub 18",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_2/c_tor_18_v.png"
+      },
+      {
+        "category": "Sub 12",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_2/c_tor_12_d.png"
+      },
+      {
+        "category": "Sub 14",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_2/c_tor_14_d.png"
+      },
+      {
+        "category": "Sub 16",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_2/c_tor_16_d.png"
+      },
+      {
+        "category": "Sub 18",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_2/c_tor_18_d.png"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Torneo Regional G4",
+    "date": "2025-01-28",
+    "category": "g4",
+    "location": "Club de Tenis San Esteban / La Union 225, San Esteban (Los Andes)",
+    "image": "/assets/images/Torneo_27_Enero.jpg",
+    "description": "",
+    "status": "upcoming",
+    "brackets": [
+      {
+        "category": "Sub 12",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_3/c_tor_12_v.png"
+      },
+      {
+        "category": "Sub 14",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_3/c_tor_14_v.png"
+      },
+      {
+        "category": "Sub 16",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_3/c_tor_16_v.png"
+      },
+      {
+        "category": "Sub 18",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_3/c_tor_18_v.png"
+      },
+      {
+        "category": "Sub 12",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_3/c_tor_12_d.png"
+      },
+      {
+        "category": "Sub 14",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_3/c_tor_14_d.png"
+      },
+      {
+        "category": "Sub 16",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_3/c_tor_16_d.png"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Torneo de Verano G2 de Menores",
+    "date": "2025-01-28",
+    "category": "g2",
+    "location": "Club de Tenis Unión - Viña del Mar",
+    "image": "/assets/images/Torneo_27_G2.jpg",
+    "description": "",
+    "status": "upcoming",
+    "externalUrl": "https://chile.tenisintegrado.com/torneio_painel_jogo/index/622",
+    "brackets": []
+  },
+  {
+    "id": 5,
+    "name": "Torneo de Verano G4 de Menores",
+    "date": "2025-02-23",
+    "category": "g4",
+    "location": "Club de Campo Granadilla",
+    "image": "/assets/images/Torneo_28_G4.jpg",
+    "description": "",
+    "status": "upcoming",
+    "brackets": [
+      {
+        "category": "Sub 10",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_4/c_tor_10_v.png"
+      },
+      {
+        "category": "Sub 12",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_4/c_tor_12_v.png"
+      },
+      {
+        "category": "Sub 14",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_4/c_tor_14_v.png"
+      },
+      {
+        "category": "Sub 16",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_4/c_tor_16_v.png"
+      },
+      {
+        "category": "Sub 18",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_4/c_tor_18_v.png"
+      },
+      {
+        "category": "Sub 10",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_4/c_tor_10_d.png"
+      },
+      {
+        "category": "Sub 12",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_4/c_tor_12_d.png"
+      },
+      {
+        "category": "Sub 14",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_4/c_tor_14_d.png"
+      },
+      {
+        "category": "Sub 16",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_4/c_tor_16_d.png"
+      },
+      {
+        "category": "Sub 18",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_4/c_tor_18_d.png"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Torneo G3 - Copa Academia de Tenis GBM",
+    "date": "2025-02-16",
+    "category": "g3",
+    "location": "Pasaje las Parkinsonias S/N Lomas del Sol, Quilpue",
+    "image": "/assets/images/Torneo_29_G3.jpg",
+    "description": "Torneo G3 - Copa Academia de Tenis GBM by Soplao Express",
+    "status": "upcoming",
+    "externalUrl": "https://chile.tenisintegrado.com/torneio_painel_info/index/628",
+    "brackets": []
+  },
+  {
+    "id": 7,
+    "name": "Torneo Nacional de Menores año 2025",
+    "date": "2025-03-18",
+    "category": "g4",
+    "location": "Club de Tenis San Felipe - La Troya",
+    "image": "/assets/images/Torneo_30_G4.jpg",
+    "description": "",
+    "status": "upcoming",
+    "externalUrl": "https://chile.tenisintegrado.com/torneio_painel_info/index/638",
+    "brackets": []
+  },
+  {
+    "id": 8,
+    "name": "TORNEO REGIONAL DE TENIS G4",
+    "date": "2025-03-25",
+    "category": "G4",
+    "location": "Club de Tenis San Jorge - Avda. Freire 1573, Quillota",
+    "image": "/assets/images/Torneo_31_G4.jpg",
+    "description": "### 📝 Ficha de Inscripción<br><br><a href='https://forms.gle/GBkHXWUo5jJm3iLcA'><button>Formulario de Inscripción</button></a><br><br>### 💳 Pago Inscripciones<br><br><b>Contacto:</b> Hans Jannasz<br><b>RUT:</b> 8.562.953-0<br><b>Cuenta Vista Nº:</b> 1067295486<br><b>Medio de Pago:</b> Mercado Pago<br><b>Correo:</b> hansjannaszd@gmail.com",
+    "status": "upcoming",
+    "brackets": [
+      {
+        "category": "Sub 10",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_5/c_tor_10_v.png"
+      },
+      {
+        "category": "Sub 12",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_5/c_tor_12_v.png"
+      },
+      {
+        "category": "Sub 14",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_5/c_tor_14_v.png"
+      },
+      {
+        "category": "Sub 16",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_5/c_tor_16_v.png"
+      },
+      {
+        "category": "Sub 18",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_5/c_tor_18_v.png"
+      },
+      {
+        "category": "Sub 10",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_5/c_tor_10_d.png"
+      },
+      {
+        "category": "Sub 12",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_5/c_tor_12_d.png"
+      },
+      {
+        "category": "Sub 14",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_5/c_tor_14_d.png"
+      },
+      {
+        "category": "Sub 16",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_5/c_tor_16_d.png"
+      },
+      {
+        "category": "Sub 18",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_5/c_tor_18_d.png"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "TORNEO REGIONAL DE TENIS G4",
+    "date": "2025-04-01",
+    "category": "G4",
+    "location": "Club de Tenis La Nueva Estrella - Lo Mardones poste Nº 20, La Palma, Quillota",
+    "image": "/assets/images/Torneo_32_G4.jpg",
+    "description": "### 📝 Ficha de Inscripción<br><br><a href='https://forms.gle/zSuc7FZz9GjVtnad7'><button>Formulario de Inscripción</button></a><br><br>### 💳 Pago Inscripciones<br><br><b>Contacto:</b> Club de Tenis La Estrella<br><b>RUT:</b> 76.102.772-7<br><b>Cuenta Corriente Nº:</b> 88157512<br><b>Banco:</b> Crédito e Inversiones<br><b>Correo:</b> cdnuevaestrella@hotmail.com",
+    "status": "upcoming",
+    "brackets": [
+      {
+        "category": "Sub 10",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_6/c_tor_10_v.png"
+      },
+      {
+        "category": "Sub 12",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_6/c_tor_12_v.png"
+      },
+      {
+        "category": "Sub 14",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_6/c_tor_14_v.png"
+      },
+      {
+        "category": "Sub 16",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_6/c_tor_16_v.png"
+      },
+      {
+        "category": "Sub 18",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_6/c_tor_18_v.png"
+      },
+      {
+        "category": "Sub 12",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_6/c_tor_12_d.png"
+      },
+      {
+        "category": "Sub 14",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_6/c_tor_14_d.png"
+      },
+      {
+        "category": "Sub 16",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_6/c_tor_16_d.png"
+      },
+      {
+        "category": "Sub 18",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_6/c_tor_18_d.png"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Torneo Regional G4",
+    "date": "2025-04-15",
+    "category": "G4",
+    "location": "Alonso de Ercilla 795, Viña del Mar",
+    "image": "/assets/images/Torneo_33_G4.jpg",
+    "description": "### 📝 Ficha de Inscripción<br><br><a href='https://docs.google.com/forms/d/e/1FAIpQLSe6VTWr9DKpcHYGR0IlLWmKmXX57Tpxzadtpb3e6SXXkn9iVw/viewform'><button>Formulario de Inscripción</button></a>",
+    "status": "upcoming",
+    "brackets": [
+      {
+        "category": "Sub 10",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_7/c_tor_10_v.png"
+      },
+      {
+        "category": "Sub 12",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_7/c_tor_12_v.png"
+      },
+      {
+        "category": "Sub 14",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_7/c_tor_14_v.png"
+      },
+      {
+        "category": "Sub 16",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_7/c_tor_16_v.png"
+      },
+      {
+        "category": "Sub 18",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_7/c_tor_18_v.png"
+      },
+      {
+        "category": "Sub 10",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_7/c_tor_10_d.png"
+      },
+      {
+        "category": "Sub 12",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_7/c_tor_12_d.png"
+      },
+      {
+        "category": "Sub 14",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_7/c_tor_14_d.png"
+      },
+      {
+        "category": "Sub 16",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_7/c_tor_16_d.png"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Torneo Regional de Menores G4",
+    "date": "2025-04-22",
+    "category": "G4",
+    "location": "Club de Tenis San Felipe - La Troya",
+    "image": "/assets/images/Torneo_34_G4.jpg",
+    "description": "### 📝 Ficha de Inscripción<br><br><a href='https://docs.google.com/forms/d/e/1FAIpQLScx-4wHa2zi-y2hBwFuOM1pHH_5-kmFviYZ2EJAh3TrVYhWvA/viewform'><button>Formulario de Inscripción</button></a><br><br>Transferencia:<br>Club de Tenis San Felipe<br>RUT: 82.824.700-k<br>Cta Cte BCI N°: 69025568<br>Correo: clubdetenissanfelipe@gmail.com",
+    "status": "upcoming",
+    "brackets": [
+      {
+        "category": "Sub 10",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_8/c_tor_10_v.png"
+      },
+      {
+        "category": "Sub 12",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_8/c_tor_12_v.png"
+      },
+      {
+        "category": "Sub 14",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_8/c_tor_14_v.png"
+      },
+      {
+        "category": "Sub 16",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_8/c_tor_16_v.png"
+      },
+      {
+        "category": "Sub 18",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_8/c_tor_18_v.png"
+      },
+      {
+        "category": "Sub 10",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_8/c_tor_10_d.png"
+      },
+      {
+        "category": "Sub 12",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_8/c_tor_12_d.png"
+      },
+      {
+        "category": "Sub 14",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_8/c_tor_14_d.png"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Torneo Regional de Menores G4",
+    "date": "2025-04-29",
+    "category": "G4",
+    "location": "Club de Tenis San Esteban - La Union 225 - San Esteban",
+    "image": "/assets/images/Torneo_35_G4.jpg",
+    "description": "### 📝 Ficha de Inscripción<br><br><a href='https://forms.gle/guVkPMD96TWMrd7b9'><button>Formulario de Inscripción</button></a>",
+    "status": "upcoming",
+    "brackets": [
+      {
+        "category": "Sub 10",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_9/c_tor_10_v.png"
+      },
+      {
+        "category": "Sub 12",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_9/c_tor_12_v.png"
+      },
+      {
+        "category": "Sub 14",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_9/c_tor_14_v.png"
+      },
+      {
+        "category": "Sub 16",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_9/c_tor_16_v.png"
+      },
+      {
+        "category": "Sub 18",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_9/c_tor_18_v.png"
+      },
+      {
+        "category": "Sub 14",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_9/c_tor_14_d.png"
+      },
+      {
+        "category": "Sub 16",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_9/c_tor_16_d.png"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Torneo G3",
+    "date": "2025-05-13",
+    "category": "G3",
+    "location": "Club de Tenis Andes - Los Villares, 1600",
+    "image": "/assets/images/Torneo_36_G3.jpg",
+    "description": "",
+    "status": "upcoming",
+    "brackets": []
+  },
+  {
+    "id": 14,
+    "name": "Torneo Regional de Menores G4",
+    "date": "2025-05-27",
+    "category": "G4",
+    "location": "Club los Molinos de Don Quijote - Bernardo Leighton 425, Peñablanca",
+    "image": "/assets/images/Torneo_37_G4.jpg",
+    "description": "### 📝 Ficha de Inscripción<br><br><a href='https://forms.gle/QGNX35HKASwz2j7S9'><button>Formulario de Inscripción</button></a>",
+    "status": "upcoming",
+    "brackets": [
+      {
+        "category": "Sub 10",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_10/c_tor_10_v.png"
+      },
+      {
+        "category": "Sub 12",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_10/c_tor_12_v.png"
+      },
+      {
+        "category": "Sub 14",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_10/c_tor_14_v.png"
+      },
+      {
+        "category": "Sub 16",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_10/c_tor_16_v.png"
+      },
+      {
+        "category": "Sub 10",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_10/c_tor_10_d.png"
+      },
+      {
+        "category": "Sub 12",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_10/c_tor_12_d.png"
+      },
+      {
+        "category": "Sub 14",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_10/c_tor_14_d.png"
+      },
+      {
+        "category": "Sub 16",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_10/c_tor_16_d.png"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Torneo G3 Stadio Italiano - Valparaiso",
+    "date": "2025-06-06",
+    "category": "G3",
+    "location": "Manuel Rodríguez, 1915, Viña del Mar",
+    "image": "/assets/images/Torneo_38_G3.jpg",
+    "description": "",
+    "status": "upcoming",
+    "brackets": []
+  },
+  {
+    "id": 16,
+    "name": "Torneo G3 Club de Tenis San Felipe",
+    "date": "2025-06-13",
+    "category": "G3",
+    "location": "La Troya, 1400, San Felipe",
+    "image": "/assets/images/Torneo_39_G3.jpg",
+    "description": "",
+    "status": "upcoming",
+    "brackets": []
+  },
+  {
+    "id": 17,
+    "name": "Torneo Regional de Menores el Tabo",
+    "date": "2025-06-24",
+    "category": "G4",
+    "location": "Canchas de tenis - Estadio las Cruces",
+    "image": "/assets/images/Torneo_40_G4.jpg",
+    "description": "### 📝 Ficha de Inscripción<br><br><a href='https://docs.google.com/forms/d/e/1FAIpQLSfJoijVnuT6VmXHmPxvPznQB1mIpYqX7mdBsqmonyOPV7k2YA/viewform?usp=send_form'><button>Formulario de Inscripción</button></a>",
+    "status": "upcoming",
+    "brackets": [
+      {
+        "category": "Sub 10",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_12/c_tor_10_v.png"
+      },
+      {
+        "category": "Sub 12",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_12/c_tor_12_v.png"
+      },
+      {
+        "category": "Sub 14",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_12/c_tor_14_v.png"
+      },
+      {
+        "category": "Sub 16",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_12/c_tor_16_v.png"
+      },
+      {
+        "category": "Sub 10",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_12/c_tor_10_d.png"
+      },
+      {
+        "category": "Sub 12",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_12/c_tor_12_d.png"
+      },
+      {
+        "category": "Sub 14",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_12/c_tor_14_d.png"
+      },
+      {
+        "category": "Sub 16",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_12/c_tor_16_d.png"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "XII Torneo de Tenis G4",
+    "date": "2025-07-08",
+    "category": "G4",
+    "location": "Stadio Italiano - Valparaiso",
+    "image": "/assets/images/Torneo_41_G4.jpg",
+    "description": "### 📝 Ficha de Inscripción<br><br><a href='https://docs.google.com/forms/d/e/1FAIpQLSeAK9cZLACgxDyLqrjBNuUQqlvh2DwQ1EcWkhu2kIe8nU9FfQ/viewform?usp=dialog'><button>Formulario de Inscripción</button></a>",
+    "status": "upcoming",
+    "brackets": [
+      {
+        "category": "Sub 10",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_11/c_tor_10_v.png"
+      },
+      {
+        "category": "Sub 12",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_11/c_tor_12_v.png"
+      },
+      {
+        "category": "Sub 16",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_11/c_tor_16_v.png"
+      },
+      {
+        "category": "Sub 18",
+        "gender": "Varones",
+        "bracketImage": "/assets/images/c_tor_11/c_tor_18_v.png"
+      },
+      {
+        "category": "Sub 14",
+        "gender": "Damas",
+        "bracketImage": "/assets/images/c_tor_11/c_tor_14_d.png"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Torneo G3 Club Espacio Santo Domingo",
+    "date": "2025-07-25",
+    "category": "G3",
+    "location": "Club Espacio Santo Domingo - Transversal 42 A Rio Maipo",
+    "image": "/assets/images/Torneo_42_G3.jpg",
+    "description": "",
+    "status": "upcoming",
+    "brackets": []
+  },
+  {
+    "id": 20,
+    "name": "Torneo de Menores G3",
+    "date": "2025-07-25",
+    "category": "G3",
+    "location": "La Troya, 1400, San Felipe",
+    "image": "/assets/images/Torneo_43_G3.jpg",
+    "description": "",
+    "status": "upcoming",
+    "brackets": []
+  },
+  {
+    "id": 21,
+    "name": "Torneo G4 La Ligua",
+    "date": "2025-08-10",
+    "category": "G4",
+    "location": "La Ligua - Lago Vichquen #1000",
+    "image": "/assets/images/Torneo_44_G3.jpg",
+    "description": "### 📝 Ficha de Inscripción<br><br><a href='https://docs.google.com/forms/d/e/1FAIpQLSd39tuV1mMHd_OEvHqWFJ2v0LcXDgUZ5Pp2RPmv9mjtPZWSvQ/viewform'><button>Formulario de Inscripción</button></a>",
+    "status": "upcoming",
+    "brackets": []
+  },
+  {
+    "id": 22,
+    "name": "Torneo G4 San Jorge",
+    "date": "2025-08-26",
+    "category": "G4",
+    "location": "Club de Tenis San Jorge - Avda. Freire #1573 - Quillota",
+    "image": "/assets/images/Torneo_45_G4.jpg",
+    "description": "### 📝 Ficha de Inscripción<br><br><a href='https://docs.google.com/forms/d/e/1FAIpQLSe2SJajtLtBBq_q_JTp-h48dlHx3Vpa9iCzqMPJKw8XHf8C6A/viewform?usp=header'><button>Formulario de Inscripción</button></a>",
+    "status": "upcoming",
+    "brackets": []
+  },
+  {
+    "id": 23,
+    "name": "Torneo G4 San Esteban",
+    "date": "2025-09-02",
+    "category": "G4",
+    "location": "Club de Tenis San Esteban - La Union 225",
+    "image": "/assets/images/Torneo_46_G4.jpg",
+    "description": "### 📝 Ficha de Inscripción<br><br><a href='https://docs.google.com/forms/d/e/1FAIpQLScj4T5UasKJtSHtIwYt8gneRq2rBOvG7bG_sANtb9Nf6CfWUw/viewform?usp=header'><button>Formulario de Inscripción</button></a>",
+    "status": "upcoming",
+    "brackets": []
+  },
+  {
+    "id": 24,
+    "name": "Torneo de Menores G3",
+    "date": "2025-09-16",
+    "category": "G3",
+    "location": "La Troya 1400 - San Felipe",
+    "image": "/assets/images/Torneo_47_G3.jpg",
+    "description": "",
+    "status": "upcoming",
+    "brackets": []
+  },
+  {
+    "id": 25,
+    "name": "Torneo G4 Llolleo Tenis Club",
+    "date": "2025-09-28",
+    "category": "G4",
+    "location": "Av Providencia 699 Llolleo - San Antonio",
+    "image": "/assets/images/Torneo_47_G4.jpg",
+    "description": "### 📝 Ficha de Inscripción<br><br><a href='https://docs.google.com/forms/d/e/1FAIpQLSebLJlbMNtUvpBeJgSKj5ZJLiPoiCMCvkN3Y6lu0x117IUGDA/viewform?usp=header'><button>Formulario de Inscripción</button></a>",
+    "status": "upcoming",
+    "brackets": []
+  },
+  {
+    "id": 26,
+    "name": "Torneo G4 TenisCarolina",
+    "date": "2025-10-14",
+    "category": "G4",
+    "location": "Laguna Vichuquen 1000 - La Ligua",
+    "image": "/assets/images/Torneo_48_G4.jpg",
+    "description": "### 📝 Ficha de Inscripción<br><br><a href='https://docs.google.com/forms/d/e/1FAIpQLSd5Q-Be0N2j4Rr0h9rH3sDbzgeV_AtqGqoRkz8px9fsT0CIXQ/viewform?usp=header'><button>Formulario de Inscripción</button></a>",
+    "status": "upcoming",
+    "brackets": []
+  },
+  {
+    "id": 27,
+    "name": "Ultimo torneo G4 del 2025",
+    "date": "2025-11-04",
+    "category": "G4",
+    "location": "Av. Freire 1574",
+    "image": "/assets/images/Torneo_49_G4.jpg",
+    "description": "### 📝 Ficha de Inscripción<br><br><a href='https://docs.google.com/forms/d/e/1FAIpQLSd5Q-Be0N2j4Rr0h9rH3sDbzgeV_AtqGqoRkz8px9fsT0CIXQ/viewform'><button>Formulario de Inscripción</button></a>",
+    "status": "upcoming",
+    "brackets": []
+  },
+  {
+    "id": 28,
+    "name": "Clasificatorio 3er Nacional de Menores",
+    "date": "2025-11-23",
+    "category": "G4",
+    "location": "Poste 20, La Palma, Quillota",
+    "image": "/assets/images/Torneo_50_G4.jpg",
+    "description": "",
+    "status": "upcoming",
+    "brackets": []
+  },
+  {
+    "id": 29,
+    "name": "Master ATV 2025",
+    "date": "2025-12-20",
+    "category": "G4",
+    "location": "Club de Tenis Valle Dorado",
+    "image": "/assets/images/Torneo_51_G4.jpg",
+    "description": "### 📝 Ficha de Inscripción<br><br><a href='https://docs.google.com/forms/d/e/1FAIpQLScj2bPrL-5azb8H8X0wHvvpcLtqUkZDtNLzLhHnwzr4u2Bx6g/viewform?usp=header'><button>Formulario de Inscripción</button></a>",
+    "status": "upcoming",
+    "brackets": []
+  }
+]
