@@ -53,14 +53,3 @@ CREATE TABLE IF NOT EXISTS rankings (
   name VARCHAR(255) NOT NULL,
   points INT NOT NULL DEFAULT 0
 );
-
--- Usuario administrador inicial
-INSERT INTO users (email, password_hash, role)
-VALUES (
-  'contacto@atvtenis.cl',
-  '$2y$10$O2e47Do9Pp.2RDo2sM1uEO6s0fYpQ9a/9jv7Su8e6kGz6aAXM3/5K',
-  'admin'
-);
-
--- Hash corresponde a la contraseña: Admin2026!
-
